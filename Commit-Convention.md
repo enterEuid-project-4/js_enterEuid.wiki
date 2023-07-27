@@ -1,5 +1,7 @@
 # 커밋 컨벤션
 
+## git commit -m "message" X => git commit 후 nvm 에서 메시지 작성!
+
 ## 제목은 최대 50글자까지 아래에 작성: ex) Feat: Add Key mapping  
 
 ## 본문은 아래에 작성  
