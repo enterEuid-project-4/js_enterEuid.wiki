@@ -1,26 +1,57 @@
 
-# 1.Html,CSS
-## 1-1. Html
-1. 웹접근성을 고려한 Symantic MarkUp을 적극 활용 (보조로 WAI-ARIA 속성 사용 가능)
-2. 인라인 스타일과 스크립트를 사용하지 않기
-3. 웹 접근성 준수하기
-4. 이미지에 alt 태그 사용
-5. 페이지 단 하나의 h1(+ 하위 요소들에 적절한 헤딩 넣기)
-6. 제목 및 메타 태그 사용(SEO 최적화)
-7. html의 유효성을 검사
-8. 이미지 및 성능 최적화 검사
-### CSS
-1. 미디어 쿼리 사용
+# Html,CSS
+## Html
+### WAI-ARIA 웹 접근성
+- 웹접근성을 고려한 _Symantic MarkUp_을 적극 활용 (보조로 WAI-ARIA 속성 사용 가능)[웹접근성 컨벤션](https://github.com/lezhin/accessibility/blob/master/aria/README.md)
+- 이미지에 alt 태그 사용
+- button 태그 적극 사용
 
-2. 마진상쇄 flex 에서는 마진상쇄가 일어나지 않으니 고려하지 않아도 된다. flex가 아니라면 밑의 사항 지키기 자식 요소는 margin-top 만 사용한다. 부모 요소는 padding 으로 조절, margin 사용하지 않는다. [빈 요소](https://developer.mozilla.org/ko/docs/Glossary/Void_element)는 height , min-height , max-height 셋 중 하나를 준다.
+### html 직접 적용 금지 항목
+- 스크립트 (따로 모듈화하여 사용할 것)
 
-3. 상황에 따른 적절한 단위 사용
+### 페이지 당 `h1` 하나 사용
+- 각 페이지 사용되는 h1 제외 나머지 h2~6까지 적절히 적용
 
-4. rem 단위
-    * 폰트사이즈, 마진, 패딩.
-5. px 단위
+### 제목 및 메타 태그 사용(SEO 최적화)
 
-6. 브라우저 크기 상관없이 정확히 고정된 사이즈여야 할 때.
+#### Metadata
+
+`<head>` 엘리먼트의 자식 엘리먼트는 아래의 순서대로 작성하세요.
+
+1. Charset
+2. X-UA-Compatible
+3. Viewport
+4. Meta
+5. Style
+6. JavaScript
+7. Title <br>
+```
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="ie=edge">
+<meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.0,minimum-scale=1.0,user-scalable=no,target-densitydpi=medium-dpi">
+<meta property="og:title" content="Hello, World!" />
+<link rel="stylesheet" href="foo.css">
+<script src="bar.js"></script>
+<title>Hello, World!</title>
+```
+### 검사 항목
+- Html validation
+- 이미지 및 성능 최적화 검사(최종)
+
+
+## CSS([Tailwind](https://tailwindcss.com/docs/configuration))
+
+### 단위 사용
+
+- `rem` 단위 [단위 변환](https://nekocalc.com/px-to-rem-converter)
+    * 폰트사이즈
+    * 마진
+    * 패딩
+
+- `px` 단위 
+    * 그 외
+
+- 브라우저 크기 상관없이 정확히 고정된 사이즈여야 할 때
     * border-radius, border-line
       * 백분율(%) 단위
 
@@ -29,9 +60,10 @@
       * 너비를 주고, 세로는 auto로 하여 종횡비를 맞춰 늘어나고 줄어들게 한다.(global style에 적용되어있다.)
     * vh(viewport height) 단위
       * 세로 비율에 따른 반응형에 사용한다.(보여지는 브라우저 화면에 영향을 받음)
-7. float, flex, grid
-      * 주 레이아웃은 flex로 처리한다.
-      * float와 grid는 사용을 지양한다.
+- float, flex, grid
+      * 주 레이아웃은 `flex`로 처리한다.
+      * ~~float~~와 ~~grid~~는 사용을 지양한다.
+- `''` 작은따옴표 사용
 
 ## JS
 
