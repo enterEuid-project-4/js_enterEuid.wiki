@@ -9,10 +9,10 @@
 ```
 
 
-`type` : 아래 테이블을 이용해 의도를 명확하게 담을 것 <br>
-`subject` : 최대 50글자 이내, 마침표는 사용 여부 알아서  <br>
-`body` : 긴 설명시 작성한다. 어떻게 했는지가 아닌, 무엇을 왜 했는지 작성한다.  <br>
-`footer` : issue tracker ID를 명시하고 싶은 경우 작성한다. (권장) 
+* `type` : 아래 테이블을 이용해 의도를 명확하게 담을 것 <br>
+*`subject` : 최대 50글자 이내, 마침표는 사용 여부 알아서  <br>
+*`body` : 긴 설명시 작성한다. 어떻게 했는지가 아닌, 무엇을 왜 했는지 작성한다.  <br>
+*`footer` : issue tracker ID를 명시하고 싶은 경우 작성한다. (권장) 
 
 ## :tada: 작성 가이드
 커밋과 동시에 작성 금지
@@ -53,10 +53,10 @@ ex) _Github issue #23_
 | remove     | 파일 삭제                                    | Remove: Delete obsolete file  |
 
 :cocktail: **꼬리말 (Optional)**:
-- Fixes: 아직 해결되지 않은 이슈 수정 중일 때 사용
-- Resolves: 이슈 해결 시 사용
-- Ref: 참고할 이슈가 있을 때 사용
-- Related to: 해당 커밋과 관련된 이슈번호 (아직 해결되지 않은 경우)
+* Fixes: 아직 해결되지 않은 이슈 수정 중일 때 사용
+* Resolves: 이슈 해결 시 사용
+* Ref: 참고할 이슈가 있을 때 사용
+* Related to: 해당 커밋과 관련된 이슈번호 (아직 해결되지 않은 경우)
 
 :cocktail: **예시**:
 `Fixes: #47 Related to: #32, #21`
