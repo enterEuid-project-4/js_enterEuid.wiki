@@ -1,6 +1,3 @@
-# :bookmark_tabs: Commit Convention
-커밋 메시지 통일성을 위한 컨벤션
- 
 ## :tada: Template
 
 ```
