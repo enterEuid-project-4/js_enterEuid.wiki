@@ -6,11 +6,16 @@
 - 이미지에 alt 태그 사용
 - button 태그 적극 사용
 
-### Html structure
+### 👍 Html structure
 
 ![레이아웃](https://github.com/enterEuid-project-4/js_enterEuid/assets/73214037/4e25ef26-8ffc-41df-9bfe-17dd317ad86b)
 
 ![레이아웃2](https://github.com/enterEuid-project-4/js_enterEuid/assets/73214037/5d5deb9b-29f4-42f2-afa1-3b1edff34a7f)
+
+### 👍 Class 명
+- BEM 패턴 - Camel Case 중
+  * Lower Camel Case <br>
+    `theFirstLetterIsNotCapitalizedAndEachWordThroughoutIs`
 
 
 ### 👍 html 직접 적용 금지 항목
