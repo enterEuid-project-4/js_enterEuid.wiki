@@ -1,8 +1,14 @@
-# 코딩 컨벤션
 
-## Html,CSS
-### Html
-1. 웹접근성을 고려한 Symantic MarkUp을 적극 활용 (보조로 WAI-ARIA 속성 사용 가능)
+# 1.Html,CSS
+## 1-1. Html
+- 웹접근성을 고려한 Symantic MarkUp을 적극 활용 (보조로 WAI-ARIA 속성 사용 가능)
+
+```<!-- X -->
+<a href="#" role="button">...</a>
+
+<!-- O -->
+<button type="button">...</button>```
+
 2. 인라인 스타일과 스크립트를 사용하지 않기
 3. 웹 접근성 준수하기
 4. 이미지에 alt 태그 사용
