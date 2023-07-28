@@ -3,6 +3,7 @@
 ## :tada:Html
 ### 👍 WAI-ARIA 웹 접근성
 - 웹접근성을 고려한 _Semantic MarkUp_을 적극 활용 (보조로 WAI-ARIA 속성 사용 가능)[웹접근성 컨벤션](https://github.com/lezhin/accessibility/blob/master/aria/README.md)
+- 이미지 태그 사용시 div태그로 감싸주고 사용하기
 - 이미지에 alt 태그 사용
 - button 태그 적극 사용
 
