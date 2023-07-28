@@ -16,8 +16,8 @@
 
 ## :tada: 작성 가이드
 커밋과 동시에 작성 금지
-`git commit -m "message" X` <br>
-=> git commit** 후 **nvm** 에서 메시지 작성!
+~~git commit -m "message~~" X <br>
+=> `**git commit**` 후 `**nvm**` 에서 메시지 작성!
 
 ## :tada: Subject 
 
