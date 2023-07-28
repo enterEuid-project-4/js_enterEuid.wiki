@@ -126,16 +126,18 @@
 
 # :tada: JS
 
+JS는 **에어비앤비 js 스타일 가이드**를 주로 참고하였습니다.
+
 ## 참고
 
 코딩 컨벤션 <br>
 [토스트 코딩 컨벤션](https://ui.toast.com/fe-guide/ko_CODING-CONVENTION)
 
-HTML, CSS
+HTML, CSS <br>
 [네이버 코딩 컨벤션](https://nuli.navercorp.com/data/convention/NHN_Coding_Conventions_for_Markup_Languages.pdf)
 
 JS
 [스탠다드 JS](https://standardjs.com/readme-kokr.html)
 [구글 js 스타일가이드](https://google.github.io/styleguide/jsguide.html)
 [에어비앤비 js 스타일 가이드](https://github.com/ParkSB/javascript-style-guide)
-
+[블로그](https://velog.io/@cada/%EC%9E%90%EB%B0%94%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8-%EC%BD%94%EB%94%A9-%EB%B0%8F-%EB%84%A4%EC%9D%B4%EB%B0%8D-%EC%BB%A8%EB%B2%A4%EC%85%98-1%ED%8E%B8)
