@@ -7,7 +7,7 @@
 <a href="#" role="button">...</a>
 
 <!-- O -->
-<button type="button">...</button>```
+<button type="button">...</button>``` <br>
 
 2. 인라인 스타일과 스크립트를 사용하지 않기
 3. 웹 접근성 준수하기
