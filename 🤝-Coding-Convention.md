@@ -1,6 +1,6 @@
 
 # Html,CSS
-## [:tada:]Html
+## :tada:Html
 ### 👍 WAI-ARIA 웹 접근성
 - 웹접근성을 고려한 _Symantic MarkUp_을 적극 활용 (보조로 WAI-ARIA 속성 사용 가능)[웹접근성 컨벤션](https://github.com/lezhin/accessibility/blob/master/aria/README.md)
 - 이미지에 alt 태그 사용
@@ -39,7 +39,7 @@
 - 이미지 및 성능 최적화 검사(최종)
 
 
-## [:tada:]CSS([Tailwind](https://tailwindcss.com/docs/configuration))
+## :tada:CSS([Tailwind](https://tailwindcss.com/docs/configuration))
 
 ### 👍 단위 사용
 
@@ -65,7 +65,7 @@
       * ~~float~~와 ~~grid~~는 사용을 지양한다.
 - `''` 작은따옴표 사용
 
-# [:tada:] JS
+# :tada: JS
 
 ## 참고
 
