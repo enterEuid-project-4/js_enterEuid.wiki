@@ -1,18 +1,18 @@
 
 # Html,CSS
-## Html
-### WAI-ARIA 웹 접근성
+## [:tada:]Html
+### 👍 WAI-ARIA 웹 접근성
 - 웹접근성을 고려한 _Symantic MarkUp_을 적극 활용 (보조로 WAI-ARIA 속성 사용 가능)[웹접근성 컨벤션](https://github.com/lezhin/accessibility/blob/master/aria/README.md)
 - 이미지에 alt 태그 사용
 - button 태그 적극 사용
 
-### html 직접 적용 금지 항목
+### 👍 html 직접 적용 금지 항목
 - 스크립트 (따로 모듈화하여 사용할 것)
 
-### 페이지 당 `h1` 하나 사용
+### 👍 페이지 당 `h1` 하나 사용
 - 각 페이지 사용되는 h1 제외 나머지 h2~6까지 적절히 적용
 
-### 제목 및 메타 태그 사용(SEO 최적화)
+### 👍 제목 및 메타 태그 사용(SEO 최적화)
 
 #### Metadata
 
@@ -34,14 +34,14 @@
 <script src="bar.js"></script>
 <title>Hello, World!</title>
 ```
-### 검사 항목
+### 👍 검사 항목
 - Html validation
 - 이미지 및 성능 최적화 검사(최종)
 
 
-## CSS([Tailwind](https://tailwindcss.com/docs/configuration))
+## [:tada:]CSS([Tailwind](https://tailwindcss.com/docs/configuration))
 
-### 단위 사용
+### 👍 단위 사용
 
 - `rem` 단위 [단위 변환](https://nekocalc.com/px-to-rem-converter)
     * 폰트사이즈
@@ -65,7 +65,7 @@
       * ~~float~~와 ~~grid~~는 사용을 지양한다.
 - `''` 작은따옴표 사용
 
-## JS
+# [:tada:] JS
 
 ## 참고
 
