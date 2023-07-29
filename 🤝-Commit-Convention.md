@@ -30,6 +30,10 @@ fixes: 추후 요구 사항반영 및 자바스크립트 적용으로 구조 변
 ~~git commit -m "message~~" X <br>
 => `git commit` 후 `nvm` 에서 메시지 작성!
 
+작업 중간에 develop 브랜치 업데이트 시 동기화 방법
+`git stash` => develop 브랜치 전환 => `git pull upstream develop` 
+=> 작업하던 브랜치 전환 => `git stash pop` => `git merge develop`
+
 ## :tada: Subject 
 
 제목은 최대 50글자까지 아래에 작성 <br>
