@@ -70,6 +70,7 @@ ex) _Github issue #23_
 | init       | 초기 생성                                    | Init: Create new project  |
 | rename     | 파일 혹은 폴더명 수정 또는 이동 작업         | Rename: Rename utils.py to helpers.py  |
 | remove     | 파일 삭제                                    | Remove: Delete obsolete file  |
+| sync     | 팀원들과 동기화                                    | Sync: Pull and Merge  |
 
 :cocktail: **꼬리말 (Optional)**:
 * Fixes: 아직 해결되지 않은 이슈 수정 중일 때 사용
