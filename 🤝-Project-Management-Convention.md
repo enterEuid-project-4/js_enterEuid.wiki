@@ -93,6 +93,12 @@
 
 <img width="507" alt="스크린샷 2023-07-29 오후 7 23 15" src="https://github.com/enterEuid-project-4/js_enterEuid/assets/73214037/879e3c0a-e1e4-42b5-9dea-817699a395b1">
 
+#### 생성된 내 이슈 프로젝트 마일스톤 내에서의 모습 ❤️ 
+
+<img width="1419" alt="스크린샷 2023-07-29 오후 8 33 25" src="https://github.com/enterEuid-project-4/js_enterEuid/assets/73214037/757d6eb6-2b89-4df0-8756-a90684906358">
+
+
+
 ## 4.Issue Closed
 
 - 생성한 이슈가 끝나면 이슈를 마감해 주어야합니다.
