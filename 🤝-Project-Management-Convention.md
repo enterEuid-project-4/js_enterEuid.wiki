@@ -24,51 +24,81 @@
 
 ### 1-2. 제목 과 내용 적기
 
-**제목의 말머리는 `[EUID App UI - Board ]`로 통일합니다.**
+**제목의 말머리는 `[EUID App UI - 내 파트명]`로 통일합니다.**
 
 <img width="900" alt="스크린샷 2023-07-29 오후 7 08 41" src="https://github.com/enterEuid-project-4/js_enterEuid/assets/73214037/00611e80-d2cf-474b-bc44-528228c95f28">
 
-### 2. 마일스톤 관리
-
-
+### 2. 마일스톤
 
 <img width="1440" alt="스크린샷 2023-07-29 오후 7 20 06" src="https://github.com/enterEuid-project-4/js_enterEuid/assets/73214037/1dfb0ca7-29e1-48ac-a4d3-a6070e0a35f4">
 
-### 2-1.
+### 2-1. 4가지 마일스톤 섹션
 
-
+- 오른 쪽 창에서 총 4가지를 관리합니다. 
+- 설정은 톱니바퀴는 눌러서 설정 가능합니다.
 
 <img width="308" alt="스크린샷 2023-07-29 오후 7 20 27" src="https://github.com/enterEuid-project-4/js_enterEuid/assets/73214037/af5ae698-1a4c-45eb-bea2-eae64d638aba">
 
 
-### 2-2.
+### 2-2. 이슈의 주인
+
+- 이슈의 주인이 되는 (본 프로젝트에서는 본인) 사람을 체크해줍니다. 
+- 기본적으로 스크럼 마스터가 되어 있으나 체크 해제해주세요. (본인 파트의 이슈일 경우)
 
 <img width="333" alt="스크린샷 2023-07-29 오후 7 20 39" src="https://github.com/enterEuid-project-4/js_enterEuid/assets/73214037/e3c85f21-e228-4f9c-b84c-76dc2ea89300">
 
-### 2-3.
+### 2-3. Label
+
+- 라벨을 달아줍니다. 해당하는 모든 항목에 체크해줍니다 . ex) css , html -> html에 tailwind css 수정 중일때
 
 <img width="338" alt="스크린샷 2023-07-29 오후 7 20 53" src="https://github.com/enterEuid-project-4/js_enterEuid/assets/73214037/09893874-12b6-4234-8458-2b2465f24067">
 
-### 2-4.
+### 2-4. 프로젝트 선택
+
+- 본 이슈에 해당하는 프로젝트를 선택해줍니다.
 
 <img width="331" alt="스크린샷 2023-07-29 오후 7 21 02" src="https://github.com/enterEuid-project-4/js_enterEuid/assets/73214037/d1aa588b-3b24-4c9c-837a-6d7ebec4965e">
 
-### 2-5.
+### 2-5. 마일스톤 프로젝트 상세 일정 선택
+
+- 몇 일 차에 진행할 프로젝트인지 선택해줍니다.
+- 지나간 날짜의 프로젝트 선택지는 표시에 뜹니다.
+
 
 <img width="331" alt="스크린샷 2023-07-29 오후 7 21 14" src="https://github.com/enterEuid-project-4/js_enterEuid/assets/73214037/29cc2972-ca1a-4bf9-8a67-880f92f816d4">
 
-### 2-6. Submit New Issue
+### 2-6. Submit New Issue (스크린 하단 버튼을 눌러주세요.)
+
+🥳 Yeah ~ 이슈 생성 완료
 
 ### 3. 이슈 생성 후 관리
 
+### 3-1. 이슈 확인
+
+- 내가 생성한 이슈가 이슈탭에 뜹니다.
+- 눌러 들어가 주세요
+
 <img width="1224" alt="스크린샷 2023-07-29 오후 7 24 39" src="https://github.com/enterEuid-project-4/js_enterEuid/assets/73214037/17a21306-e197-4ed3-a08b-4457ee6624de">
 
-<img width="345" alt="스크린샷 2023-07-29 오후 7 23 04" src="https://github.com/enterEuid-project-4/js_enterEuid/assets/73214037/f4fa4e28-d4cb-4bd9-be06-d644f0c0f940">
-
-
-<img width="507" alt="스크린샷 2023-07-29 오후 7 23 15" src="https://github.com/enterEuid-project-4/js_enterEuid/assets/73214037/879e3c0a-e1e4-42b5-9dea-817699a395b1">
+### 3-2. 프로젝트 관리하기
 
 <img width="1440" alt="스크린샷 2023-07-29 오후 7 22 36" src="https://github.com/enterEuid-project-4/js_enterEuid/assets/73214037/fb8528cc-c1b6-4841-88fb-16b1ac97bdf0">
 
+- 이슈 스크린의 오른쪽에 project에 섹션에 있는 아래 화살표를 눌러주세요.
+- 3가지 모두 설정 할 필요는 없지만 빨간 색 표시는 모두 해주세요.
+
+<img width="345" alt="스크린샷 2023-07-29 오후 7 23 04" src="https://github.com/enterEuid-project-4/js_enterEuid/assets/73214037/f4fa4e28-d4cb-4bd9-be06-d644f0c0f940">
+
+#### + Staus 를 누르시면 현재 진행 상황을 넣어주실 수 있습니다. Todo(할 일), In Process(진행 중), Done(이슈 종료)
+
+<img width="507" alt="스크린샷 2023-07-29 오후 7 23 15" src="https://github.com/enterEuid-project-4/js_enterEuid/assets/73214037/879e3c0a-e1e4-42b5-9dea-817699a395b1">
+
+## Issue Closed
+
+- 생성한 이슈가 끝나면 이슈를 마감해 주어야합니다.
+- 다시 내가 생성한 이슈에 들어와서
+- 하단의 close를 눌러주세요 
+
 <img width="912" alt="스크린샷 2023-07-29 오후 7 24 59" src="https://github.com/enterEuid-project-4/js_enterEuid/assets/73214037/be8e1e19-b656-4718-8b7d-a1549b3ff6b1">
 
+### 🥳 Yeah ~ Issue Closed
