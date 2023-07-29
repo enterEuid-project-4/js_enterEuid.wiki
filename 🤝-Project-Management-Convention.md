@@ -93,7 +93,7 @@
 
 <img width="507" alt="스크린샷 2023-07-29 오후 7 23 15" src="https://github.com/enterEuid-project-4/js_enterEuid/assets/73214037/879e3c0a-e1e4-42b5-9dea-817699a395b1">
 
-## Issue Closed
+## 4.Issue Closed
 
 - 생성한 이슈가 끝나면 이슈를 마감해 주어야합니다.
 - 다시 내가 생성한 이슈에 들어와서
@@ -102,3 +102,13 @@
 <img width="912" alt="스크린샷 2023-07-29 오후 7 24 59" src="https://github.com/enterEuid-project-4/js_enterEuid/assets/73214037/be8e1e19-b656-4718-8b7d-a1549b3ff6b1">
 
 ### 🥳 Yeah ~ Issue Closed
+
+## 5. 이슈 생성 실수
+
+- 생성된 이슈는 삭제가 불가합니다. (제가 못 찾는 걸 수 있어요 ^^)
+- 이럴때는 이슈를 Shut down 해주세요
+- 이슈 마감때와 마찬가지로 이슈 스크린의 하단에서 `Closed` 옆의 화살표를 눌러서 `Closed as not planned` 를 누르면 끝
+
+<img width="912" alt="스크린샷 2023-07-29 오후 8 27 42" src="https://github.com/enterEuid-project-4/js_enterEuid/assets/73214037/b2bbc805-2f52-4524-87e1-c7eede65d180">
+
+
