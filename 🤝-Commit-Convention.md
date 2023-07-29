@@ -32,9 +32,9 @@ fixes: 추후 요구 사항반영 및 자바스크립트 적용으로 구조 변
 
 - 작업 중간에 develop 브랜치 업데이트 시 동기화 방법
   1. `git stash`
-  2. develop 브랜치 전환
+  2. `git switch develop`
   3. `git pull upstream develop` 
-  4. 작업하던 브랜치 전
+  4. `git switch <작업 branch>`
   5. `git stash pop` 
   6. `git merge develop`
 
