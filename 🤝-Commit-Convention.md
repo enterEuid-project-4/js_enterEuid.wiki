@@ -17,7 +17,7 @@
 ## :tada: 예시
 
 ```
-markup:  EUID App UI board 메인 페이지 마크업 구조 변경
+Markup:  EUID App UI board 메인 페이지 마크업 구조 변경
 
 메인 페이지 Q&A 게시판 언어 카테고리별 구분 게시글 리스트 마크업 초안 입니다
              
@@ -25,7 +25,7 @@ fixes: 추후 요구 사항반영 및 자바스크립트 적용으로 구조 변
 ```
 
 ```
- Feat: EUID App UI main 메인(홈) 페이지 JS 초안
+Feat: EUID App UI main 메인(홈) 페이지 JS 초안
     
 메인(홈) 페이지의 Carousel 부분에 Swiper.js를 활용하여, 슬라이드 기능을 만들었습니다.
 
